@@ -1,0 +1,3 @@
+[Daemon]
+LockOnResume=false
+Timeout=30

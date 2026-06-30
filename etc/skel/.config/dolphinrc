@@ -1,0 +1,14 @@
+[General]
+ShowStatusBar=FullWidth
+Version=202
+ViewPropsTimestamp=2026,6,26,20,30,32.466
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled
+
+[PreviewSettings]
+Plugins=appimagethumbnail,audiothumbnail,comicbookthumbnail,cursorthumbnail,directorythumbnail,djvuthumbnail,ebookthumbnail,exrthumbnail,imagethumbnail,jpegthumbnail,kraorathumbnail,opendocumentthumbnail,svgthumbnail,windowsexethumbnail,windowsimagethumbnail,fontthumbnail,evince,glycin-heif,glycin-image-rs,glycin-jxl,glycin-svg,exe-thumbnailer

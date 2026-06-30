@@ -1,0 +1,11 @@
+[Favorites-org.kde.plasma.kickoff.favorites.instance-28-9320eca6-6ffd-4c68-a382-d5f57885500b]
+ordering=preferred://browser,applications:vivaldi-stable.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-28-global]
+ordering=preferred://browser,applications:vivaldi-stable.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-3-9320eca6-6ffd-4c68-a382-d5f57885500b]
+ordering=preferred://browser,org.kde.kontact.desktop,systemsettings.desktop,org.kde.dolphin.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-3-global]
+ordering=preferred://browser,org.kde.kontact.desktop,systemsettings.desktop,org.kde.dolphin.desktop
